@@ -1,0 +1,328 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(250, 244, 244, 0.5);
+    text-transform: capitalize;
+}
+
+/*///\\\\\\\\\\\\\\\\\\\\\\\\\\\topopopop////////\\\\\\\\\*/
+.top {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    background: #f5f5f5;
+    border-bottom: 2px solid #ddd;
+    font-size: 14px;
+}
+
+.bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: #f5f5f5;
+    height: auto;
+}
+
+.bar img {
+    width: 170px;
+    height: 70px;
+    cursor: pointer;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+.links li {
+    list-style: none;
+    color: rgb(11, 11, 11);
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+}
+
+.links li:hover {
+    color: rgb(184, 180, 162);
+    transform: translateY(-3px);
+}
+
+.links li::after {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: rgb(135, 133, 127);
+    transition: 0.3s;
+}
+
+.links li:hover::after {
+    width: 100%;
+}
+
+.links li i {
+    font-size: 20px;
+}
+
+@media (max-width:567px) {
+    .top {
+        flex-wrap: wrap;
+        justify-content: center;
+        flex-direction: column;
+        gap: 20px
+    }
+
+    .bar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/*\//////////\secccccctionnnn\\\\\\\\\\\\\\\\/\*/
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.girls {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 30px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.side {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.femal {
+    background: #fff;
+    overflow: hidden;
+    position: relative;
+    transition: all 0.4s ease;
+    flex: 0 0 30%;
+    max-width: 350px;
+    height: 400px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.girls .femal:nth-child(2) {
+    transform: translateY(-70px);
+}
+
+.femal:hover {
+    transform: translateY(-15px) scale(1.1);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.femal img {
+    flex: 1;
+    overflow: hidden;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.femal:hover img {
+    transform: scale(1.1);
+}
+
+.left h3 {
+    margin: 0;
+    color: rgb(5, 5, 5);
+    font-size: 22px;
+}
+
+.icons i {
+    font-size: 22px;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+.sides {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-top: 1px solid black;
+    padding: 10px 20px 25px;
+}
+
+.sides button {
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+
+}
+
+.myBtn {
+    background-color: #000;
+    color: #ddd
+}
+
+.btn {
+    background-color: rgb(240, 245, 245);
+    color: red;
+}
+
+.sides button:hover {
+    transform: scale(1.1);
+}
+
+
+
+/*////\\\\\\\\\\\\\\\\\\\\\\\kids////*/
+.kids {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.kide {
+    background: #fff;
+    overflow: hidden;
+    position: relative;
+    transition: all 0.4s ease;
+    flex: 0 0 30%;
+    max-width: 350px;
+    height: 400px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.kide img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.5s;
+    background-size: cover;
+}
+
+.kids .kide:nth-child(2) {
+    transform: translateY(70px);
+}
+
+.kide:hover {
+    transform: translateY(-10px);
+}
+
+.kids .kide:nth-child(2):hover {
+    transform: translateY(50px);
+}
+
+.text {
+    margin-bottom: 60px;
+    font-size: 50px;
+    text-align: center;
+    position: relative;
+    font-weight: 800;
+    margin-top: 20px;
+    color: rgb(94, 93, 93);
+}
+
+.text::before {
+    content: '';
+    position: absolute;
+    width: 20%;
+    height: 6px;
+    background-color: rgb(73, 73, 73);
+    bottom: -23px;
+    left: 40%;
+    border-radius: 0px 0px 20px 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #fff;
+}
+
+table th {
+    background: #222;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+table tr:hover {
+    background: #f5f5f5;
+}
+
+tfoot td {
+    font-weight: bold;
+    font-size: 18px;
+    background: #eee;
+}
+
+.tab {
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    background: white;
+}
+
+@media (max-width:567px) {
+    .girls{
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        line-height: 30px;
+
+    }
+    .mal{
+        margin-top: 100px;
+    }
+
+    .kids {
+        flex-direction:column;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
